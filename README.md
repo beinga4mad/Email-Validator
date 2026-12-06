@@ -21,8 +21,8 @@ A command-line tool written in Python that checks whether an email address is va
 ## Installation
 
 ```bash
-git clone <your-repository-url>
-cd email-validator
+git clone https://github.com/beinga4mad/Email-Validator.git
+cd Email-Validator
 pip install -r requirements.txt
 ```
 
